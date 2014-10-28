@@ -1,0 +1,1 @@
+functional writing style for CALL METHOD
