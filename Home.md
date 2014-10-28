@@ -1,18 +1,27 @@
 Welcome to the abapOpenChecks wiki!
 
+## Installation
+todo
 
-CHECK_01 - IF in IF
-CHECK_02 - EXIT outside of loop
-CHECK_03 - TRY without CATCH
-CHECK_04 - Line length
-CHECK_05 - 7 bit ASCII
-CHECK_06 - Check for use of pretty printer
-CHECK_07 - functional writing style for CALL METHOD
-CHECK_08 - REFRESH is obsolete
-CHECK_09 - Tab instead of spaces
-CHECK_10 - Use icon_ constants
-CHECK_11 - Max one statement per line
-CHECK_12 - Specify SORT order
-CHECK_13 - Sequential blank lines
-CHECK_14 - Commented code
-CHECK_15 - IS REQUESTED is obsolete
+## Updating
+todo
+
+## Removing
+todo
+
+## Checks
+* [[CHECK_01 - IF in IF|ZCL_AOC_CHECK_01]]
+* [[CHECK_02 - EXIT outside of loop|ZCL_AOC_CHECK_02]]
+* [[CHECK_03 - TRY without CATCH|ZCL_AOC_CHECK_03]]
+* [[CHECK_04 - Line length|ZCL_AOC_CHECK_04]]
+* [[CHECK_05 - 7 bit ASCII|ZCL_AOC_CHECK_05]]
+* [[CHECK_06 - Check for use of pretty printer|ZCL_AOC_CHECK_06]]
+* [[CHECK_07 - functional writing style for CALL METHOD|ZCL_AOC_CHECK_07]]
+* [[CHECK_08 - REFRESH is obsolete|ZCL_AOC_CHECK_08]]
+* [[CHECK_09 - Tab instead of spaces|ZCL_AOC_CHECK_09]]
+* [[CHECK_10 - Use icon_ constants|ZCL_AOC_CHECK_10]]
+* [[CHECK_11 - Max one statement per line|ZCL_AOC_CHECK_11]]
+* [[CHECK_12 - Specify SORT order|ZCL_AOC_CHECK_12]]
+* [[CHECK_13 - Sequential blank lines|ZCL_AOC_CHECK_13]]
+* [[CHECK_14 - Commented code|ZCL_AOC_CHECK_14]]
+* [[CHECK_15 - IS REQUESTED is obsolete|ZCL_AOC_CHECK_15]]
