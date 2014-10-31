@@ -6,8 +6,11 @@ todo
 ## Updating
 todo
 
-## Removing
+## Uninstall
 todo
+
+## Bugs/Feature requests
+Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues)
 
 ## Checks
 * [[CHECK_01 - IF in IF|ZCL_AOC_CHECK_01]]
@@ -26,3 +29,4 @@ todo
 * [[CHECK_14 - Commented code|ZCL_AOC_CHECK_14]]
 * [[CHECK_15 - IS REQUESTED is obsolete|ZCL_AOC_CHECK_15]]
 * [[CHECK_16 - LEAVE is obsolete|ZCL_AOC_CHECK_16]]
+* [[CHECK_17 - Definitions in top of routine|ZCL_AOC_CHECK_17]]
