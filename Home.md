@@ -25,3 +25,4 @@ todo
 * [[CHECK_13 - Sequential blank lines|ZCL_AOC_CHECK_13]]
 * [[CHECK_14 - Commented code|ZCL_AOC_CHECK_14]]
 * [[CHECK_15 - IS REQUESTED is obsolete|ZCL_AOC_CHECK_15]]
+* [[CHECK_16 - LEAVE is obsolete|ZCL_AOC_CHECK_16]]
