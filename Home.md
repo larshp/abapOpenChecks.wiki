@@ -1,15 +1,15 @@
 Welcome to the abapOpenChecks wiki!
 
 ## Installation
-todo
+Install using abapGit, or copy the source code manually into your system.
 
 ## Updating
-todo
+Run abapGit, click "pull". Note that the option will only show up if new code has been added to the repository.
 
 ## Uninstall
 todo
 
-## Bugs/Feature requests
+## Bugs/Questions/Feature requests
 Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues)
 
 ## Checks
