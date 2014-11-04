@@ -30,3 +30,4 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues)
 * [[CHECK_15 - IS REQUESTED is obsolete|ZCL_AOC_CHECK_15]]
 * [[CHECK_16 - LEAVE is obsolete|ZCL_AOC_CHECK_16]]
 * [[CHECK_17 - Definitions in top of routine|ZCL_AOC_CHECK_17]]
+* [[CHECK_18 - Empty branch|ZCL_AOC_CHECK_18]]
