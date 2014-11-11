@@ -32,3 +32,4 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues)
 * [[CHECK_17 - Definitions in top of routine|ZCL_AOC_CHECK_17]]
 * [[CHECK_18 - Empty branch|ZCL_AOC_CHECK_18]]
 * [[CHECK_19 - Use LINE OF|ZCL_AOC_CHECK_19]]
+* [[CHECK_20 - Bad indentation|ZCL_AOC_CHECK_20]]
