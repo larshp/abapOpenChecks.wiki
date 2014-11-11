@@ -7,7 +7,7 @@ Install using abapGit, or copy the source code manually into your system.
 Run abapGit, click "pull". Note that the option will only show up if new code has been added to the repository.
 
 ## Uninstall
-todo
+TODO: Will be added as a feature in abapGit
 
 ## Bugs/Questions/Feature requests
 Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues)
