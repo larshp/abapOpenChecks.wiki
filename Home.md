@@ -1,13 +1,13 @@
 Welcome to the abapOpenChecks wiki!
 
 ## Installation
-Install using abapGit, or copy the source code manually into your system.
+Install using abapGit, or copy the source code manually into your system. Installing via abapGit requires an empty package to be created use eg. $AOC
 
 ## Updating
 Run abapGit, click "pull". Note that the option will only show up if new code has been added to the repository.
 
 ## Uninstall
-TODO: Will be added as a feature in abapGit
+Run abapGit, click "uninstall".
 
 ## Bugs/Questions/Feature requests
 Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues)
