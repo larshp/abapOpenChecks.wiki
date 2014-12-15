@@ -37,3 +37,4 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues)
 * [[CHECK_22 - Conditions contain identical code|ZCL_AOC_CHECK_22]]
 * [[CHECK_23 - CHECK outside of loop|ZCL_AOC_CHECK_23]]
 * [[CHECK_24 - Identical code blocks|ZCL_AOC_CHECK_24]]
+* [[CHECK_25 - Selection screen data not referenced statically|ZCL_AOC_CHECK_25]]
