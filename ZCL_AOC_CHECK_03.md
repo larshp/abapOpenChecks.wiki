@@ -6,12 +6,12 @@ Example:
 
 ```
 TRY.
-  zcl_class->method( ).
+  lo_obj->method( ).
 ENDTRY.
 ```
 
 can be reduced to
 
 ```
-  zcl_class->method( ).
+lo_obj->method( ).
 ```
