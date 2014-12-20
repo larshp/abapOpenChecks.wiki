@@ -38,3 +38,4 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues)
 * [[CHECK_23 - CHECK outside of loop|ZCL_AOC_CHECK_23]]
 * [[CHECK_24 - Identical code blocks|ZCL_AOC_CHECK_24]]
 * [[CHECK_25 - Selection screen data not referenced statically|ZCL_AOC_CHECK_25]]
+* [[CHECK_26 - No direct changes to standard tables|ZCL_AOC_CHECK_26]]
