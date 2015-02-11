@@ -20,4 +20,4 @@ FORM foo.
 ENDFORM.
 ```
 
-
+Note: this check allows for customizing the order of TYPE, DEFINE, CONSTANT, STATIC and FIELD-SYMBOL declarations
