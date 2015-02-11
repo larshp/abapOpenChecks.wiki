@@ -10,7 +10,7 @@ Run abapGit, click "pull". Note that the option will only show up if new code ha
 Run abapGit, click "uninstall".
 
 ## Bugs/Questions/Feature requests
-Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues)
+Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Also make sure to look into the ABAP unit tests for the check, it might clarify some issues.
 
 ## Checks
 * [[CHECK_01 - IF in IF|ZCL_AOC_CHECK_01]]
