@@ -1,2 +1,3 @@
 ## Specify SORT order
-Add DESCENDING or ASCENDING after each field
+No implicit sorting, the developer should choose the sorting required.
+Add DESCENDING or ASCENDING after each field.
