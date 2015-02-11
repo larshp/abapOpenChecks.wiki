@@ -1,3 +1,23 @@
 ## Definitions in top of routine
 
-Check that DATA and other definitions are in top of routine(FORM/METHOD).
+Check that DATA and other definitions are in top of routine(FORM/METHOD). Traditionally variables are declared at top of modularization block.
+
+Example:
+```
+FORM foo.
+  gv_moo = 2.
+  DATA: lv_bar TYPE i.
+  ....
+ENDFORM.
+```
+should be changed to
+
+```
+FORM foo.
+  DATA: lv_bar TYPE i.
+  gv_moo = 2.
+  ....
+ENDFORM.
+```
+
+
