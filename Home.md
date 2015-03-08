@@ -20,7 +20,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_05 - 7 bit ASCII|ZCL_AOC_CHECK_05]]
 * [[CHECK_06 - Check for use of pretty printer|ZCL_AOC_CHECK_06]]
 * [[CHECK_07 - Functional writing style for CALL METHOD|ZCL_AOC_CHECK_07]]
-* [[CHECK_08 - REFRESH is obsolete|ZCL_AOC_CHECK_08]]
+* [[CHECK_08 - Obsolete statement|ZCL_AOC_CHECK_08]]
 * [[CHECK_09 - Tab instead of spaces|ZCL_AOC_CHECK_09]]
 * [[CHECK_10 - Use icon_ constants|ZCL_AOC_CHECK_10]]
 * [[CHECK_11 - Max one statement per line|ZCL_AOC_CHECK_11]]
