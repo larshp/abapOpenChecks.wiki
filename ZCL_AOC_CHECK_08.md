@@ -1,5 +1,36 @@
-## REFRESH is obsolete
+## Obsolete statement
 
+
+### REFRESH is obsolete
 Use CLEAR or FREE instead
 
 see http://help.sap.com/abapdocu_731/en/abaprefresh_itab.htm
+
+### LEAVE is obsolete
+
+Use
+* LEAVE PROGRAM
+* LEAVE TO TRANSACTION
+* LEAVE TO SCREEN
+* LEAVE SCREEN
+* LEAVE LIST-PROCESSING
+
+instead
+
+see http://help.sap.com/abapdocu_702/en/abapleave-.htm
+
+
+### IS REQUESTED is obsolete
+
+use IS SUPPLIED instead
+
+see http://help.sap.com/abapdocu_702/en/abenlogexp_requested.htm
+
+
+### COMPUTE is obsolete
+see http://help.sap.com/abapdocu_740/en/abapcompute.htm
+
+see http://help.sap.com/abapdocu_740/en/abenassign_calc_guidl.htm
+
+### MOVE is obsolete
+see http://help.sap.com/abapdocu_740/en/abapmove_obs.htm
