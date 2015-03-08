@@ -34,3 +34,9 @@ see http://help.sap.com/abapdocu_740/en/abenassign_calc_guidl.htm
 
 ### MOVE is obsolete
 see http://help.sap.com/abapdocu_740/en/abapmove_obs.htm
+
+### Obsolete operator
+see http://help.sap.com/abapdocu_740/en/abenobsolete_logexp_op.htm
+
+### Use new operator
+see http://help.sap.com/abapdocu_740/en/abenlogexp_any_operand.htm
