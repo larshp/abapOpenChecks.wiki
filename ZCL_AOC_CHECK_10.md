@@ -3,7 +3,7 @@
 Example:
 
 ```
-lv_icon = ''@00@''.
+lv_icon = '@00@'.
 ```
 
 replace with constant
