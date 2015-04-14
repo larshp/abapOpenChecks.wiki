@@ -1,1 +1,1 @@
-currently not in use
+obsolete, moved to [[CHECK_08 - Obsolete statement|ZCL_AOC_CHECK_08]]
