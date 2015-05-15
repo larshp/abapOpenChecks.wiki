@@ -41,3 +41,4 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_26 - No direct changes to standard tables|ZCL_AOC_CHECK_26]]
 * [[CHECK_27 - Last statement is RETURN|ZCL_AOC_CHECK_27]]
 * [[CHECK_28 - Space before . or ,|ZCL_AOC_CHECK_28]]
+* [[CHECK_29 - Naming, Local test classes|ZCL_AOC_CHECK_29]]
