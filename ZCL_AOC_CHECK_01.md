@@ -7,7 +7,7 @@ IF condition1.
   ENDIF.
 ENDIF.
 ```
-Can be reducded to
+Can be reduced to
 ```
 IF ( condition1 ) AND ( condition2 ).
   ...
