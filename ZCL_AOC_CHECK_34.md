@@ -8,7 +8,7 @@ CASE lv_foo.
     ...
     code
     ...
-ENDCASE
+ENDCASE.
 ```
 
 can be transformed to the following, it will become easier to get an overview of the CASE
@@ -17,7 +17,7 @@ can be transformed to the following, it will become easier to get an overview of
 CASE lv_foo.
   WHEN 'BAAR'
     PERFORM foobar.
-ENDCASE
+ENDCASE.
 
 FORM foobar.
   ...
