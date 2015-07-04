@@ -40,3 +40,12 @@ see http://help.sap.com/abapdocu_740/en/abenobsolete_logexp_op.htm
 
 ### Use new operator
 see http://help.sap.com/abapdocu_740/en/abenlogexp_any_operand.htm
+
+### DEMAND is obsolete
+see http://help.sap.com/abapdocu_731/en/abapdemand.htm
+
+### SUPPLY is obsolete
+see http://help.sap.com/abapdocu_731/en/abapsupply.htm
+
+### CONTEXTS is obsolete
+see http://help.sap.com/abapdocu_731/en/abapcontexts.htm
