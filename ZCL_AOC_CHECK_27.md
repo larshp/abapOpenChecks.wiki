@@ -2,7 +2,7 @@ Last statement is RETURN.
 
 Remove the RETURN statement, and the program will work the same.
 
-```
+```abap
 ...
   IF p_subrut[] IS INITIAL.
     WRITE: / 'foobar'.
@@ -11,7 +11,7 @@ Remove the RETURN statement, and the program will work the same.
 ENDFORM. 
 ```
 Can be reduced to
-```
+```abap
 ...
   IF p_subrut[] IS INITIAL.
     WRITE: / 'foobar'.
