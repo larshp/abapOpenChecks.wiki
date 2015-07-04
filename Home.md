@@ -45,3 +45,4 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_30 - EXPORTING can be omitted|ZCL_AOC_CHECK_30]]
 * [[CHECK_31 - Extended Program Check, Filterable|ZCL_AOC_CHECK_31]]
 * [[CHECK_32 - Database access|ZCL_AOC_CHECK_32]]
+* [[CHECK_33 - Append structure field names|ZCL_AOC_CHECK_33]]
