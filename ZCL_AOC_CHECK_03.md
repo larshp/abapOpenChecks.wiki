@@ -4,7 +4,7 @@ Remove TRY block, or implement CATCH case
 
 Example:
 
-```
+```abap
 TRY.
   lo_obj->method( ).
 ENDTRY.
@@ -12,6 +12,6 @@ ENDTRY.
 
 can be reduced to
 
-```
+```abap
 lo_obj->method( ).
 ```
