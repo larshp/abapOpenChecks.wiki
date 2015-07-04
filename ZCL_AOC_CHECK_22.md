@@ -1,7 +1,7 @@
 ## Conditions contain identical code
 
 Example:
-```
+```abap
 IF lv_foo = lv_bar.
   lv_moo = abap_true.
   WRITE: / lv_moo.
@@ -10,7 +10,7 @@ ELSE.
 ENDIF.
 ```
 can be reduced to
-```
+```abap
 lv_moo = abap_true.
 IF lv_foo = lv_bar.
   WRITE: / lv_moo. 
