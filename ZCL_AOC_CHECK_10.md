@@ -2,13 +2,13 @@
 
 Example:
 
-```
+```abap
 lv_icon = '@00@'.
 ```
 
 replace with constant
 
-```
+```abap
 lv_icon = icon_dummy.
 ```
 
