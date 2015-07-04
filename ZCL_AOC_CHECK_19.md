@@ -4,7 +4,7 @@ When eg. looping at a table and the destination variable is not defined as LINE 
 
 
 Example:
-```
+```abap
 DATA: lt_table TYPE TABLE OF usr02,
 
 FIELD-SYMBOLS: <ls_wa> TYPE usr02.
@@ -17,7 +17,7 @@ ENDLOOP.
 
 should be changed to
 
-```
+```abap
 DATA: lt_table TYPE TABLE OF usr02,
 
 FIELD-SYMBOLS: <ls_wa> LIKE LINE OF lt_table.
