@@ -2,4 +2,6 @@
 
 Selection screen contains a field that is not referenced statically in the program. Remove the field.
 
+Radio buttons can be ignored, as one of the options are typically implemented with ELSE or WHEN OTHERS
+
 NOTE: this check returns a error if the field is only referenced dynamically
