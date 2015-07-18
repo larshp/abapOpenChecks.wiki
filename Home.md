@@ -1,6 +1,6 @@
 abapOpenChecks is a collection of checks for [SAP Code Inspector](http://wiki.scn.sap.com/wiki/display/ABAP/Code+Inspector). The checks can be customized to match your scenario and requirements, some checks might not be applicable for your applications.
 
-Do note that some checks might give wrong results or be very slow, submit an issue if you find an error, pull requests also welcome.
+Do note that some checks might give wrong results or be very slow, submit an issue if you find an error, pull requests are also welcome.
 
 ## Installation
 Install using [abapGit](https://github.com/larshp/abapGit), or copy the source code manually into your system. Installing via abapGit requires an empty package to be created use eg. $AOC
