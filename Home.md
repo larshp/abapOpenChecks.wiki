@@ -4,7 +4,7 @@ abapOpenChecks is a collection of checks for [SAP Code Inspector](http://wiki.sc
 Install using [abapGit](https://github.com/larshp/abapGit), or copy the source code manually into your system. Installing via abapGit requires an empty package to be created use eg. $AOC
 
 ## SCI setup
-- Activate checks in SCI(Goto -> Management Of -> Tests)
+- Activate checks in transaction SCI(Goto -> Management Of -> Tests)
 - Configure check variant
 
 ## Updating
