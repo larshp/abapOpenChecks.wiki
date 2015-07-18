@@ -6,6 +6,8 @@ Install using [abapGit](https://github.com/larshp/abapGit), or copy the source c
 ## Updating
 Run abapGit, click "pull". Note that the option will only show up if new code has been added to the repository.
 
+Or click "import zip" if using the offline project feature in abapGit.
+
 ## Uninstall
 Run abapGit, click "uninstall".
 
