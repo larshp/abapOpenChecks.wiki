@@ -1,5 +1,3 @@
-Welcome to the abapOpenChecks wiki!
-
 abapOpenChecks is a collection of checks for SAP code inspector. The checks can be customized to match your scenario and requirements, some checks might not be applicable for your applications.
 
 ## Installation
