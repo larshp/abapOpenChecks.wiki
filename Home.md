@@ -55,3 +55,4 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_34 - Large WHEN construct|ZCL_AOC_CHECK_34]]
 * [[CHECK_35 - Message not in use|ZCL_AOC_CHECK_35]]
 * [[CHECK_36 - Exception text not in use|ZCL_AOC_CHECK_36]]
+* [[CHECK_37 - Define message texts in SE91|ZCL_AOC_CHECK_37]]
