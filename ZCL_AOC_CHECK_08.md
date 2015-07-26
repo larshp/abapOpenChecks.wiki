@@ -49,3 +49,6 @@ see http://help.sap.com/abapdocu_731/en/abapsupply.htm
 
 ### CONTEXTS is obsolete
 see http://help.sap.com/abapdocu_731/en/abapcontexts.htm
+
+### ADD, SUBTRACT, MULTIPLY, DIVIDE obsolete
+see http://help.sap.com/abapdocu_740/en/abencalc_expresssion_guidl.htm
