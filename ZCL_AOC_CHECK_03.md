@@ -1,4 +1,6 @@
-## TRY without CATCH
+## Wrong use of TRY-CATCH
+
+### TRY without CATCH
 
 Remove TRY block, or implement CATCH case
 
@@ -14,4 +16,24 @@ can be reduced to
 
 ```abap
 lo_obj->method( ).
+```
+
+### Nesting with same exception
+
+constructs like
+
+```abap
+               CATCH zcx_error.
+             ENDTRY.
+           CATCH zcx_error.
+         ENDTRY.
+       CATCH zcx_error.
+     ENDTRY.
+```
+
+can typically be reduced to 
+
+```abap
+       CATCH zcx_error.
+     ENDTRY.
 ```
