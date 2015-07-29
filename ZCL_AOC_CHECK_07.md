@@ -13,3 +13,17 @@ Can be reduced to
 ```abap
 lo_obj->method( ).
 ```
+
+### Use functional writing style instead of RECEIVING
+
+```abap
+zcl_foo=>bar(        
+  RECEIVING           
+    rv_moo = lv_boo ).
+```
+
+can be reduced to
+
+```abap
+lv_boo = zcl_foo=>bar( ).
+```
