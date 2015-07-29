@@ -1,1 +1,7 @@
-obsolete, moved to [[CHECK_08 - Obsolete statement|ZCL_AOC_CHECK_08]]
+## Kernel CALL
+
+see https://www.cupfighter.net/2011/03/abap-underverse
+
+For getting system call stack use function module SYSTEM_CALLSTACK
+
+Execute system command on application server use function module SXPG_COMMAND_EXECUTE and transaction SM69 
