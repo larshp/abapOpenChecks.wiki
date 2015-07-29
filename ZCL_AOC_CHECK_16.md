@@ -16,3 +16,5 @@ to
    EXPORTING
      A_WERKS = p_werks.
 ```
+
+Note: does not work very well with pragmas
