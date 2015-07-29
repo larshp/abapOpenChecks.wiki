@@ -1,1 +1,18 @@
-obsolete, moved to [[CHECK_08 - Obsolete statement|ZCL_AOC_CHECK_08]]
+### Line contains only . or ).
+
+change
+
+```abap
+  CALL FUNCTION 'ZASDF'
+   EXPORTING
+     A_WERKS = p_werks
+     .
+```
+
+to 
+
+```abap
+  CALL FUNCTION 'ZASDF'
+   EXPORTING
+     A_WERKS = p_werks.
+```
