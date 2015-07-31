@@ -3,3 +3,6 @@
 Check for commented code, does not work with new expression operators(NEW, DATA, REF etc.)
 
 NOTE: This check is slow
+
+### Configuration
+![Configuration](img/default_conf.png)
