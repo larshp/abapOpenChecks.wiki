@@ -15,4 +15,4 @@ ENDIF.
 ```
 
 ### Configuration
-![Configuration!](img/default_conf.png)
+![Configuration](img/default_conf.png)
