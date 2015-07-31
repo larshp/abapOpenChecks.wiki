@@ -55,3 +55,9 @@ see http://help.sap.com/abapdocu_740/en/abencalc_expresssion_guidl.htm
 
 ### CALL DIALOG is obsolete
 http://help.sap.com/abapdocu_702/en/abapcall_dialog.htm
+
+### OCCURS is obsolete
+http://help.sap.com/abapdocu_702/en/abapdata_occurs.htm
+
+### WITH HEADER LINE is obsolete
+http://help.sap.com/abapdocu_702/en/abapdata_header_line.htm
