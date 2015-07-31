@@ -21,3 +21,6 @@ ENDFORM.
 ```
 
 Note: this check allows for customizing the order of TYPE, DEFINE, CONSTANT, STATIC and FIELD-SYMBOL declarations
+
+### Configuration
+![Configuration](img/17_conf.png)
