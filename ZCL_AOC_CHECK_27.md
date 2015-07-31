@@ -18,3 +18,6 @@ Can be reduced to
   ENDIF.
 ENDFORM. 
 ```
+
+### Configuration
+![Configuration](img/default_conf.png)
