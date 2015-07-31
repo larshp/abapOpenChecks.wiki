@@ -13,3 +13,6 @@ IF ( condition1 ) AND ( condition2 ).
   ...
 ENDIF.
 ```
+
+### Configuration
+![Configuration!](img/default_conf.png)
