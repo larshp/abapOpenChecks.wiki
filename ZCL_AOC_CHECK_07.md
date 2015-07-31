@@ -27,3 +27,6 @@ can be reduced to
 ```abap
 lv_boo = zcl_foo=>bar( ).
 ```
+
+### Configuration
+![Configuration](img/default_conf.png)
