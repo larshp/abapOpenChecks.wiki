@@ -37,3 +37,6 @@ can typically be reduced to
        CATCH zcx_error.
      ENDTRY.
 ```
+
+### Configuration
+![Configuration](img/default_conf.png)
