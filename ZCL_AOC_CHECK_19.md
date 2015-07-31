@@ -29,3 +29,6 @@ ENDLOOP.
 ```
 
 as this allows to easily change the definition of lt_table without changing the definition of the work area.
+
+### Configuration
+![Configuration](img/19_conf.png)
