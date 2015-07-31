@@ -16,3 +16,6 @@ IF lv_foo = lv_bar.
   WRITE: / lv_moo. 
 ENDIF.
 ```
+
+### Configuration
+![Configuration](img/default_conf.png)
