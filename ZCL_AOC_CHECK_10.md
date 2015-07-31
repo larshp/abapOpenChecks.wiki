@@ -13,3 +13,6 @@ lv_icon = icon_dummy.
 ```
 
 Constants can be found via standard report RSTXICON
+
+### Configuration
+![Configuration](img/default_conf.png)
