@@ -25,3 +25,6 @@ FORM foobar.
   ...
 ENDFORM.
 ```
+
+### Configuration
+![Configuration](img/34_conf.png)
