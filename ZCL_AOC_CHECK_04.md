@@ -5,3 +5,6 @@ The number of lines shown in a short dump or the debugger is limited. Traditiona
 See http://help.sap.com/abapdocu_740/en/abenline_width_guidl.htm
 
 See http://stackoverflow.com/questions/903754/do-you-still-limit-line-length-in-code
+
+### Configuration
+![Configuration](img/04_conf.png)
