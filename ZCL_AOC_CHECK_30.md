@@ -15,3 +15,6 @@ lx_error->to_fpm_error(
   iv_ref_name  = lv_field_name
   iv_ref_index = lv_row ).
 ```
+
+### Configuration
+![Configuration](img/default_conf.png)
