@@ -10,13 +10,13 @@ http://scn.sap.com/community/abap/blog/2015/08/14/naviagation-to-a-source-code-f
 If using the get_text( ) method along with message,
 
 ```abap
-MESSAGE lo_cx->get_text( ) type 'S'.
+MESSAGE lo_cx->get_text( ) TYPE 'S'.
 ```
 
 the message will not show up properly, use the exception directly instead
 
 ```abap
-MESSAGE lo_cx type 'S'.
+MESSAGE lo_cx TYPE 'S'.
 ```
 
 ### Configuration
