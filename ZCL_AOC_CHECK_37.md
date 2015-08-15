@@ -6,7 +6,7 @@ http://www.saphub.com/abap-tutorial/messages-in-abap/
 
 http://scn.sap.com/community/abap/blog/2015/08/14/naviagation-to-a-source-code-from-the-message-long-text
 
-## Message based Exceptions get_text( )
+## Message based exceptions, method get_text( )
 
 If using the get_text( ) method along with message,
 
