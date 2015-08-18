@@ -60,3 +60,4 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_37 - Define message texts in SE91|ZCL_AOC_CHECK_37]]
 * [[CHECK_38 - Avoid use of SELECT-ENDSELECT|ZCL_AOC_CHECK_38]]
 * [[CHECK_39 - Smartforms global definitions naming conventions|ZCL_AOC_CHECK_39]]
+* [[CHECK_40 - Check SY-SUBRC|ZCL_AOC_CHECK_40]]
