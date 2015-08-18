@@ -62,6 +62,8 @@ http://help.sap.com/abapdocu_702/en/abapdata_occurs.htm
 ### WITH HEADER LINE is obsolete
 http://help.sap.com/abapdocu_702/en/abapdata_header_line.htm
 
+### RANGES is obsolete
+http://help.sap.com/abapdocu_702/en/abapranges.htm
 
 ### Configuration
 ![Configuration](img/default_conf.png)
