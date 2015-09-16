@@ -65,5 +65,7 @@ http://help.sap.com/abapdocu_702/en/abapdata_header_line.htm
 ### RANGES is obsolete
 http://help.sap.com/abapdocu_702/en/abapranges.htm
 
+also see http://scn.sap.com/docs/DOC-10274
+
 ### Configuration
 ![Configuration](img/default_conf.png)
