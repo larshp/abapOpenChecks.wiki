@@ -22,7 +22,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 
 ## Checks
 * [[CHECK_01 - IF in IF|ZCL_AOC_CHECK_01]]
-* [[CHECK_02 - EXIT outside of loop|ZCL_AOC_CHECK_02]]
+* [[CHECK_02 - EXIT or CHECK outside of loop|ZCL_AOC_CHECK_02]]
 * [[CHECK_03 - Wrong use of TRY-CATCH|ZCL_AOC_CHECK_03]]
 * [[CHECK_04 - Line length|ZCL_AOC_CHECK_04]]
 * [[CHECK_05 - 7 bit ASCII|ZCL_AOC_CHECK_05]]
