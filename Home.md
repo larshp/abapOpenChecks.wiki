@@ -43,7 +43,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_20 - Bad indentation|ZCL_AOC_CHECK_20]]
 * [[CHECK_21 - Unused FORM parameter|ZCL_AOC_CHECK_21]]
 * [[CHECK_22 - Conditions contain identical code|ZCL_AOC_CHECK_22]]
-* [[CHECK_23 - CHECK outside of loop|ZCL_AOC_CHECK_23]]
+* CHECK_23 - obsolete
 * [[CHECK_24 - Identical code blocks|ZCL_AOC_CHECK_24]]
 * [[CHECK_25 - Selection screen data not referenced statically|ZCL_AOC_CHECK_25]]
 * [[CHECK_26 - No direct changes to standard tables|ZCL_AOC_CHECK_26]]
