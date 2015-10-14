@@ -66,12 +66,12 @@ http://help.sap.com/abapdocu_702/en/abapdata_header_line.htm
 http://help.sap.com/abapdocu_702/en/abapranges.htm
 
 ### Arithmetic CORRESPONDING is obsolete
-ADD-CORRESPONDING
-SUBTRACT-CORRESPONDING
-MULTIPLY-CORRESPONDING
-DIVIDE-CORRESPONDING
+* ADD-CORRESPONDING
+* SUBTRACT-CORRESPONDING
+* MULTIPLY-CORRESPONDING
+* DIVIDE-CORRESPONDING
 
-http://help.sap.com/erp2005_ehp_04/helpdata/en/fc/eb32e2358411d1829f0000e829fbfe/content.htm
+see http://help.sap.com/erp2005_ehp_04/helpdata/en/fc/eb32e2358411d1829f0000e829fbfe/content.htm
 
 ## Additional information
 See http://scn.sap.com/docs/DOC-10274
