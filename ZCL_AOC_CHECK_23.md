@@ -1,5 +1,5 @@
-## obsolete
+## Chained Statements
 
-obsolete, moved to CHECK_02
+Use chained statements mainly for declarations
 
-will later contain new check logic
+http://help.sap.com/abapdocu_740/en/abenchained_statements_guidl.htm
