@@ -61,3 +61,5 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_38 - Avoid use of SELECT-ENDSELECT|ZCL_AOC_CHECK_38]]
 * [[CHECK_39 - Smartforms global definitions naming conventions|ZCL_AOC_CHECK_39]]
 * [[CHECK_40 - Check SY-SUBRC|ZCL_AOC_CHECK_40]]
+* [[CHECK_41 - Empty line in statement|ZCL_AOC_CHECK_41]]
+* [[CHECK_42 - Identical WHEN code|ZCL_AOC_CHECK_42]]
