@@ -17,14 +17,14 @@ ENDIF.
 or
 ```abap
 ELSE.
-  IF cond.
+  IF condition.
     ...
   ENDIF.
 ENDIF.
 ```
 Can be reduced to
 ```abap
-ELSEIF cond.
+ELSEIF condition.
   ...
 ENDIF.
 ```
