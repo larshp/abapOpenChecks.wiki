@@ -7,4 +7,4 @@ Provides additional default checks for checking SY-SUBRC, it checks for the foll
 - ASSIGN COMPONENT
 
 ### Configuration
-todo, add screenshot
+![Configuration](img/default_conf.png)
