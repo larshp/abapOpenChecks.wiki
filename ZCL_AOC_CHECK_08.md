@@ -80,4 +80,4 @@ http://help.sap.com/abapdocu_702/en/abapset_extended_check.htm
 See http://scn.sap.com/docs/DOC-10274
 
 ### Configuration
-![Configuration](img/default_conf.png)
+![Configuration](img/08_conf.png)
