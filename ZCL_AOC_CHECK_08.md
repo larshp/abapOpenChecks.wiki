@@ -76,6 +76,9 @@ see http://help.sap.com/erp2005_ehp_04/helpdata/en/fc/eb32e2358411d1829f0000e829
 ### Do not use SET EXTENDED CHECK
 http://help.sap.com/abapdocu_702/en/abapset_extended_check.htm
 
+### LOCAL is obsolete
+http://help.sap.com/abapdocu_702/en/abaplocal_shortref.htm
+
 ## Additional information
 See http://scn.sap.com/docs/DOC-10274
 
