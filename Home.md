@@ -65,6 +65,5 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_42 - Identical WHEN code|ZCL_AOC_CHECK_42]]
 
 ## Utilities
-* [[CHECK_01 - IF in IF|ZCL_AOC_CHECK_01]]
-ZAOC_CLONES                    Find cloned methods
-ZAOC_PERFORMANCE               abapOpenChecks Performance Test
+* [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
+* [[ZAOC_PERFORMANCE|ZAOC_PERFORMANCE]] Performance Test
