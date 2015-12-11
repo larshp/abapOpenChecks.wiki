@@ -1,6 +1,6 @@
 ## Parameter name can be omitted
 
-Only works for functional style method calls, probably does not work very well for nested method calls.
+Only works for functional style method calls, probably does not work very well for nested and chained method calls.
 
 Example:
 
