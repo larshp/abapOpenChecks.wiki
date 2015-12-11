@@ -11,7 +11,7 @@ lo_column = lo_columns->get_column( columnname = 'FOOBAR' ).
 can be changed to
 
 ```abap
-lo_column = lo_columns->get_column( columnname = 'FOOBAR' ).
+lo_column = lo_columns->get_column( 'FOOBAR' ).
 ```
 
 ### Configuration
