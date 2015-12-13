@@ -64,6 +64,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_41 - Empty line in statement|ZCL_AOC_CHECK_41]]
 * [[CHECK_42 - Identical WHEN code|ZCL_AOC_CHECK_42]]
 * [[CHECK_43 - Parameter name can be omitted|ZCL_AOC_CHECK_43]]
+* [[CHECK_44 - EXPORTING can be changed to RETURNING|ZCL_AOC_CHECK_44]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
