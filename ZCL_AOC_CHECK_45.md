@@ -1,13 +1,42 @@
 ## Use expressions
 
 #### Use lines( ) expression
-todo
+
+```abap
+DESCRIBE TABLE lt_table LINES lv_lines
+```
+Can be reduced to
+```abap
+lv_lines = lines( lt_table ).
+```
+Sometimes lv_lines is only used once after this, in this case consider removing the variable and replacing with the expression.
 
 #### Use NEW abc( ) expression
-todo
+```abap
+DATA: lo_foo TYPE REF TO zcl_foobar.
+CREATE OBJECT lo_foo
+  EXPORTING
+    iv_moo = 'ABC'.
+```
+Can be reduced to
+```abap
+DATA(lo_moo) = NEW zcl_foobar( 'ABC' ).
+```
 
 #### Declare variable in LOOP statement
-todo
+```abap
+DATA: ls_foo LIKE LINE OF lt_table.
+LOOP AT lt_table INTO ls_foo.
+   ...
+ENDLOOP.
+```
+Can be reduced to
+```abap
+LOOP AT lt_table INTO DATA(ls_foo).
+   ...
+ENDLOOP.
+```
+Similarily with FIELD-SYMBOLS
 
 ### Configuration
 todo
