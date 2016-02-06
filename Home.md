@@ -66,6 +66,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_43 - Parameter name can be omitted|ZCL_AOC_CHECK_43]]
 * [[CHECK_44 - EXPORTING can be changed to RETURNING|ZCL_AOC_CHECK_44]]
 * [[CHECK_45 - Use expressions|ZCL_AOC_CHECK_45]]
+* [[CHECK_46 - Shadowed variable|ZCL_AOC_CHECK_46]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
