@@ -67,6 +67,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_44 - EXPORTING can be changed to RETURNING|ZCL_AOC_CHECK_44]]
 * [[CHECK_45 - Use expressions|ZCL_AOC_CHECK_45]]
 * [[CHECK_46 - Shadowed variable|ZCL_AOC_CHECK_46]]
+* [[CHECK_47 - RFC call error handling|ZCL_AOC_CHECK_47]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
