@@ -1,6 +1,6 @@
 ## Shadowed variable
 
-Returns error for shadowed variables or field-symbols.
+Returns error for shadowed variables or field-symbols. Note: does not work if a data declaration is shadowing a variable defined with TABLES.
 
 Example:
 
