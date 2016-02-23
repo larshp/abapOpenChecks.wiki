@@ -68,8 +68,10 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_45 - Use expressions|ZCL_AOC_CHECK_45]]
 * [[CHECK_46 - Shadowed variable|ZCL_AOC_CHECK_46]]
 * [[CHECK_47 - RFC call error handling|ZCL_AOC_CHECK_47]]
+* [[CHECK_48 - Table DEFAULT KEY|ZCL_AOC_CHECK_48]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
 * [[ZAOC_PERFORMANCE|ZAOC_PERFORMANCE]] Performance Test
 * [[ZAOC_OPEN_TRANSPORT|ZAOC_OPEN_TRANSPORT]] Errors in open transports
+* [[ZAOC_DATE_ANALYSIS|ZAOC_DATE_ANALYSIS]] Date Analysis
