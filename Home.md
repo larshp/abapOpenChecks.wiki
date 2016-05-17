@@ -69,6 +69,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_46 - Shadowed variable|ZCL_AOC_CHECK_46]]
 * [[CHECK_47 - RFC call error handling|ZCL_AOC_CHECK_47]]
 * [[CHECK_48 - Table DEFAULT KEY|ZCL_AOC_CHECK_48]]
+* [[CHECK_49 - Double space|ZCL_AOC_CHECK_49]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
