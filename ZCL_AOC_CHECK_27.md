@@ -1,4 +1,4 @@
-Last statement is RETURN.
+Last statement is RETURN or CLEAR
 
 Remove the RETURN statement, and the program will work the same.
 
