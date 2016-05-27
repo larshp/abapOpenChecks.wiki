@@ -70,6 +70,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_47 - RFC call error handling|ZCL_AOC_CHECK_47]]
 * [[CHECK_48 - Table DEFAULT KEY|ZCL_AOC_CHECK_48]]
 * [[CHECK_49 - Double space|ZCL_AOC_CHECK_49]]
+* [[CHECK_50 - ASSERT and unit test ASSERT|ZCL_AOC_CHECK_50]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
