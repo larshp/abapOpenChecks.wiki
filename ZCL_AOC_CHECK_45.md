@@ -38,5 +38,23 @@ ENDLOOP.
 ```
 Similarily with FIELD-SYMBOLS
 
+#### Use condense( )
+todo
+
+#### Use concate_lines_of( )
+todo
+
+#### Use shift_left( ) or shift_right( )
+todo
+
+#### Use to_upper( ) or to_lower( )
+todo
+
+#### Use translate( )
+todo
+
+#### Use string templates
+todo
+
 ### Configuration
 todo
