@@ -79,6 +79,9 @@ http://help.sap.com/abapdocu_702/en/abapset_extended_check.htm
 ### LOCAL is obsolete
 http://help.sap.com/abapdocu_702/en/abaplocal_shortref.htm
 
+### DO 1 TIMES
+huh?
+
 ## Additional information
 See http://scn.sap.com/docs/DOC-10274
 
