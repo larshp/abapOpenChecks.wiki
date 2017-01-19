@@ -72,6 +72,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_49 - Double space|ZCL_AOC_CHECK_49]]
 * [[CHECK_50 - ASSERT and unit test ASSERT|ZCL_AOC_CHECK_50]]
 * [[CHECK_51 - Open SQL - Escape host variables|ZCL_AOC_CHECK_51]]
+* [[CHECK_52 - Pragma placement|ZCL_AOC_CHECK_52]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
