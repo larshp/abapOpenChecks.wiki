@@ -1,0 +1,27 @@
+## Function module recommendations
+
+### REUSE_ALV_GRID_DISPLAY
+use cl_salv_table=>factory or cl_gui_alv_grid
+
+### SO_NEW_DOCUMENT_ATT_SEND_API1
+use cl_bcs
+
+### SAPGUI_PROGRESS_INDICATOR
+use cl_progress_indicator
+
+### SUBST_GET_FILE_LIST
+see note 1686357
+
+### JOB_CREATE or JOB_SUBMIT
+use cl_bp_abap_job
+
+### POPUP_TO_DECIDE
+use POPUP_TO_CONFIRM
+
+### ROUND
+use built in round()
+
+see https://answers.sap.com/questions/112120/rounding-off-logic-for-8-decimal-places.html
+
+### Configuration
+todo
