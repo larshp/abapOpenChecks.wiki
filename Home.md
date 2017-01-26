@@ -73,6 +73,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_50 - ASSERT and unit test ASSERT|ZCL_AOC_CHECK_50]]
 * [[CHECK_51 - Open SQL - Escape host variables|ZCL_AOC_CHECK_51]]
 * [[CHECK_52 - Pragma placement|ZCL_AOC_CHECK_52]]
+* [[CHECK_53 - Function module recommendations|ZCL_AOC_CHECK_53]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
