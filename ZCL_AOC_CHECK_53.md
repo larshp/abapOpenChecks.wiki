@@ -19,7 +19,7 @@ use cl_bp_abap_job
 use POPUP_TO_CONFIRM
 
 ### ROUND
-use built in round()
+use built in function: round()
 
 see https://answers.sap.com/questions/112120/rounding-off-logic-for-8-decimal-places.html
 
