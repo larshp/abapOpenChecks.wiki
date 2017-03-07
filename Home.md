@@ -75,6 +75,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_52 - Pragma placement|ZCL_AOC_CHECK_52]]
 * [[CHECK_53 - Function module recommendations|ZCL_AOC_CHECK_53]]
 * [[CHECK_54 - CALL TRANSACTION authority check|ZCL_AOC_CHECK_54]]
+* [[CHECK_55 - Statements can be chained|ZCL_AOC_CHECK_55]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
