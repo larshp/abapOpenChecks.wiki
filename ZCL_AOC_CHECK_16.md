@@ -3,31 +3,31 @@
 change
 
 ```abap
-  CALL FUNCTION 'ZASDF'
-   EXPORTING
-     A_WERKS = p_werks
-     .
+CALL FUNCTION 'ZASDF'
+  EXPORTING
+    A_WERKS = p_werks
+    .
 ```
 
 to 
 
 ```abap
-  CALL FUNCTION 'ZASDF'
-   EXPORTING
-     A_WERKS = p_werks.
+CALL FUNCTION 'ZASDF'
+  EXPORTING
+    A_WERKS = p_werks.
 ```
 
 Or
 
 ```abap
-  lo_object->method( p_werks
-     ).
+lo_object->method( p_werks
+   ).
 ```
 
 to 
 
 ```abap
-  lo_object->method( p_werks ).
+lo_object->method( p_werks ).
 ```
 
 Note: does not work very well with pragmas
