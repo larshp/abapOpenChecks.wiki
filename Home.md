@@ -36,7 +36,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_13 - Sequential blank lines|ZCL_AOC_CHECK_13]]
 * [[CHECK_14 - Commented code|ZCL_AOC_CHECK_14]]
 * [[CHECK_15 - Kernel CALL|ZCL_AOC_CHECK_15]]
-* [[CHECK_16 - Line contains only . or ).|ZCL_AOC_CHECK_16]]
+* [[CHECK_16 - Line contains only "." or ")."|ZCL_AOC_CHECK_16]]
 * [[CHECK_17 - Definitions in top of routine|ZCL_AOC_CHECK_17]]
 * [[CHECK_18 - Empty branch|ZCL_AOC_CHECK_18]]
 * [[CHECK_19 - Use LINE OF|ZCL_AOC_CHECK_19]]
