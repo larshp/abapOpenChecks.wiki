@@ -1,4 +1,4 @@
-## Space before . or ,
+## Space before "." or ","
 
 Remove unnecessary spaces
 
