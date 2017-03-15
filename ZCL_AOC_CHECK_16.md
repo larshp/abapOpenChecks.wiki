@@ -1,4 +1,4 @@
-### Line contains only . or ).
+### Line contains only "." or ")."
 
 change
 
