@@ -82,6 +82,9 @@ http://help.sap.com/abapdocu_702/en/abaplocal_shortref.htm
 ### DO 1 TIMES
 huh?
 
+### DO VARYING is obsolete
+https://help.sap.com/http.svc/rc/abapdocu_751_index_htm/7.51/en-US/abapdo_varying.htm
+
 ## Additional information
 See http://scn.sap.com/docs/DOC-10274
 
