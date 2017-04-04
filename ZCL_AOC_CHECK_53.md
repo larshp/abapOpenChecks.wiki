@@ -23,5 +23,8 @@ use built in function: round()
 
 see https://answers.sap.com/questions/112120/rounding-off-logic-for-8-decimal-places.html
 
+### GUI_DOWNLOAD or GUI_UPLOAD
+use CL_GUI_FRONTEND_SERVICES
+
 ### Configuration
 todo
