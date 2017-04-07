@@ -68,7 +68,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_45 - Use expressions|ZCL_AOC_CHECK_45]]
 * [[CHECK_46 - Shadowed variable|ZCL_AOC_CHECK_46]]
 * [[CHECK_47 - RFC call error handling|ZCL_AOC_CHECK_47]]
-* [[CHECK_48 - Table DEFAULT KEY|ZCL_AOC_CHECK_48]]
+* [[CHECK_48 - Internal tables|ZCL_AOC_CHECK_48]]
 * [[CHECK_49 - Double space|ZCL_AOC_CHECK_49]]
 * [[CHECK_50 - ASSERT and unit test ASSERT|ZCL_AOC_CHECK_50]]
 * [[CHECK_51 - Open SQL - Escape host variables|ZCL_AOC_CHECK_51]]
