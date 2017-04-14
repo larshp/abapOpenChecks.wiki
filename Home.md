@@ -77,6 +77,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_54 - CALL TRANSACTION authority check|ZCL_AOC_CHECK_54]]
 * [[CHECK_55 - Statements can be chained|ZCL_AOC_CHECK_55]]
 * [[CHECK_56 - Method parameters|ZCL_AOC_CHECK_56]]
+* [[CHECK_57 - MESSAGE in global classes|ZCL_AOC_CHECK_57]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
