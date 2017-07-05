@@ -6,8 +6,8 @@ Syntax highlighting is not possible when reading short dumps
 or change history of source code.
 
 See: 
-http://help.sap.com/abapdocu_740/en/abenlower_upper_case_guidl.htm
-http://help.sap.com/abapdocu_740/en/abenuse_pretty_printer_guidl.htm
+https://help.sap.com/http.svc/rc/abapdocu_751_index_htm/7.51/en-US/abenlower_upper_case_guidl.htm
+https://help.sap.com/http.svc/rc/abapdocu_751_index_htm/7.51/en-US/abenuse_pretty_printer_guidl.htm
 
 Currently this check does not work for web dynpro applications
 
