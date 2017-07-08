@@ -2,4 +2,4 @@
 
 Use chained statements mainly for declarations
 
-http://help.sap.com/abapdocu_740/en/abenchained_statements_guidl.htm
+https://help.sap.com/http.svc/rc/abapdocu_751_index_htm/7.51/en-US/abenchained_statements_guidl.htm
