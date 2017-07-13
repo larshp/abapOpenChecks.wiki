@@ -4,7 +4,7 @@
 ### REFRESH is obsolete
 Use CLEAR or FREE instead
 
-see http://help.sap.com/abapdocu_731/en/abaprefresh_itab.htm
+see https://help.sap.com/http.svc/rc/abapdocu_751_index_htm/7.51/en-US/abaprefresh_itab.htm
 
 ### LEAVE is obsolete
 
