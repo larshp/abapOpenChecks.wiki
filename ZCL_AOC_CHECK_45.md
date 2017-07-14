@@ -56,5 +56,19 @@ todo
 #### Use string templates
 todo
 
+#### Use REF
+
+```abap
+GET REFERENCE OF i_data INTO lo_data.
+```
+
+can be replaced with
+
+```abap
+lo_data = REF #( i_data )
+```
+
+see example: https://help.sap.com/doc/abapdocu_750_index_htm/7.50/en-US/abapget_reference.htm
+
 ### Configuration
 todo
