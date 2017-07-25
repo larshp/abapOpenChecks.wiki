@@ -3,4 +3,4 @@
 Find obsolete code
 
 ### Configuration
-todo
+![Configuration](img/default_conf.png)
