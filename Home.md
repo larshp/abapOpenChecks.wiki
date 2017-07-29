@@ -79,6 +79,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_56 - Method parameters|ZCL_AOC_CHECK_56]]
 * [[CHECK_57 - MESSAGE or list processing in global classes|ZCL_AOC_CHECK_57]]
 * [[CHECK_58 - Method not referenced statically|ZCL_AOC_CHECK_58]]
+* [[CHECK_59 - Logical expression structure|ZCL_AOC_CHECK_59]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
