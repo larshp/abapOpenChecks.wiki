@@ -17,5 +17,7 @@ IF ( foo = bar AND moo = boo ) OR laa = baa.
 IF foo = bar AND ( moo = boo OR laa = baa ).
 ```
 
+Does not work if variables are named as keywords, eg. AND IF OR
+
 ### Configuration
 todo
