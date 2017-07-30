@@ -2,7 +2,7 @@
 
 Unused method parameter, not supplied from anywhere. Remove parameter.
 
-Only works for OPTIONAL parameters in global classes.
+Only works for methods in global classes with at least 2 optional parameters and 1 mandatory parameter.
 
 ### Configuration
 ![Configuration](img/default_conf.png)
