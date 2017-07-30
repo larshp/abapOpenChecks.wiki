@@ -18,4 +18,4 @@ IF foo = bar AND ( moo = boo OR laa = baa ).
 ```
 
 ### Configuration
-![Configuration](img/default_conf.png)
+todo
