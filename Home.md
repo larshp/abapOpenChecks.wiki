@@ -81,6 +81,8 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_58 - Method not referenced statically|ZCL_AOC_CHECK_58]]
 * [[CHECK_59 - Logical expression structure|ZCL_AOC_CHECK_59]]
 * [[CHECK_60 - Concatenation of string templates|ZCL_AOC_CHECK_60]]
+* [[CHECK_61 - WIP|ZCL_AOC_CHECK_61]]
+* [[CHECK_62 - LOOP simplification/performance|ZCL_AOC_CHECK_62]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
