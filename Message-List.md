@@ -1,3 +1,5 @@
+List of error messages for each check, out of date
+
 Check   | Message 
 ------------- | :------------ 
 01 | IF in IF, can easily be reduced
