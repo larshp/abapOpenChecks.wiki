@@ -89,3 +89,6 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[ZAOC_PERFORMANCE|ZAOC_PERFORMANCE]] Performance Test
 * [[ZAOC_OPEN_TRANSPORT|ZAOC_OPEN_TRANSPORT]] Errors in open transports
 * [[ZAOC_DATE_ANALYSIS|ZAOC_DATE_ANALYSIS]] Date Analysis
+* [[ZAOC_CLEARANCE|ZAOC_CLEARANCE]]
+* [[ZAOC_LINE_LENGTH|ZAOC_LINE_LENGTH]]
+* [[ZAOC_LINES_TREE|ZAOC_LINES_TREE]]
