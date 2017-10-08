@@ -84,6 +84,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_61 - WIP|ZCL_AOC_CHECK_61]]
 * [[CHECK_62 - LOOP simplification/performance|ZCL_AOC_CHECK_62]]
 * [[CHECK_63 - ABAP Doc - Check parameter consistency|ZCL_AOC_CHECK_63]]
+* [[CHECK_64 - Unit test not covering class|ZCL_AOC_CHECK_64]]
 
 ## Utilities
 * [[ZAOC_CLONES|ZAOC_CLONES]] Find cloned methods
