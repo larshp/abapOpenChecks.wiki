@@ -21,7 +21,7 @@ use POPUP_TO_CONFIRM
 ### ROUND
 use built in function: round()
 
-see https://answers.sap.com/questions/112120/rounding-off-logic-for-8-decimal-places.html
+https://help.sap.com/doc/abapdocu_751_index_htm/7.51/en-US/abendec_floating_point_functions.htm
 
 ### GUI_DOWNLOAD or GUI_UPLOAD
 use CL_GUI_FRONTEND_SERVICES
