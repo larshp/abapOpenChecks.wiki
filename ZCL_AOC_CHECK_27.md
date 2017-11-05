@@ -1,5 +1,4 @@
-Last statement is RETURN or CLEAR
-
+#### Last statement is RETURN
 Remove the RETURN statement, and the program will work the same.
 
 ```abap
@@ -18,6 +17,12 @@ Can be reduced to
   ENDIF.
 ENDFORM. 
 ```
+
+#### Last statement is CLEAR or FREE
+todo
+
+#### Last statement is CHECK or EXIT
+todo
 
 ### Configuration
 ![Configuration](img/default_conf.png)
