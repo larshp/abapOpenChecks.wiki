@@ -78,7 +78,7 @@ Please create a [new issue](https://github.com/larshp/abapOpenChecks/issues). Ma
 * [[CHECK_55 - Statements can be chained|ZCL_AOC_CHECK_55]]
 * [[CHECK_56 - Method parameters|ZCL_AOC_CHECK_56]]
 * [[CHECK_57 - MESSAGE or list processing in global classes|ZCL_AOC_CHECK_57]]
-* [[CHECK_58 - Method not referenced statically|ZCL_AOC_CHECK_58]]
+* [[CHECK_58 - Method or constant not referenced statically|ZCL_AOC_CHECK_58]]
 * [[CHECK_59 - Logical expression structure|ZCL_AOC_CHECK_59]]
 * [[CHECK_60 - Concatenation of string templates|ZCL_AOC_CHECK_60]]
 * [[CHECK_61 - WIP|ZCL_AOC_CHECK_61]]
