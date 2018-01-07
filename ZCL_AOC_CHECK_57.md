@@ -1,10 +1,1 @@
-## MESSAGE in global classes
-
-Use message based class exceptions for error handling
-
-## WRITE in global classes
-
-Refactor solution so classes are not responsible for GUI output
-
-### Configuration
-todo
+Obsolete, moved to http://docs.abapopenchecks.org

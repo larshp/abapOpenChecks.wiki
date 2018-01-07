@@ -1,10 +1,1 @@
-## Identical code blocks
-
-This check will search through all code of the current object to look for identical code blocks.
-
-Double click the error to see the identical code blocks.
-
-Consider doing [extract method](http://refactoring.com/catalog/extractMethod.html).
-
-### Configuration
-![Configuration](img/24_conf.png)
+Obsolete, moved to http://docs.abapopenchecks.org

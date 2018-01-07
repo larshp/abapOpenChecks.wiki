@@ -1,11 +1,1 @@
-## Pragma placement
-
-Place pragmas at end of line before , or .
-
-See:
-https://help.sap.com/doc/abapdocu_750_index_htm/7.50/en-US/abenpragma.htm#@@ITOC@@ABENPRAGMA_2
-
-Note that this check is more strict than the SAP recommendation
-
-### Configuration
-![Configuration](img/default_conf.png)
+Obsolete, moved to http://docs.abapopenchecks.org

@@ -1,10 +1,1 @@
-## Kernel CALL
-
-see https://www.cupfighter.net/2011/03/abap-underverse
-
-For getting system call stack use function module SYSTEM_CALLSTACK
-
-Execute system command on application server use function module SXPG_COMMAND_EXECUTE and transaction SM69 
-
-### Configuration
-![Configuration](img/default_conf.png)
+Obsolete, moved to http://docs.abapopenchecks.org

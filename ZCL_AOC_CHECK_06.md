@@ -1,15 +1,1 @@
-## Check pretty printer use
-                                                                        
-Use pretty printer according to standards.
-                                                                        
-Syntax highlighting is not possible when reading short dumps
-or change history of source code.
-
-See: 
-https://help.sap.com/http.svc/rc/abapdocu_751_index_htm/7.51/en-US/abenlower_upper_case_guidl.htm
-https://help.sap.com/http.svc/rc/abapdocu_751_index_htm/7.51/en-US/abenuse_pretty_printer_guidl.htm
-
-Currently this check does not work for web dynpro applications
-
-### Configuration
-![Configuration](img/06_conf.png)
+Obsolete, moved to http://docs.abapopenchecks.org

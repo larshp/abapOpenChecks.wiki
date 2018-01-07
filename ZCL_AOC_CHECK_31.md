@@ -1,9 +1,1 @@
-## Extended Program Check, Filterable
-
-This calls the standard Extended Program Checks with all checks enabled.
-In the settings for this check it is possible to filter the error codes, so only some of the errors from the extended check is shown.
-
-For more information on the specific error, run extended program check manually
-
-### Configuration
-![Configuration](img/31_conf.png)
+Obsolete, moved to http://docs.abapopenchecks.org

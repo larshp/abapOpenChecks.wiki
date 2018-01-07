@@ -1,10 +1,1 @@
-## Line length
-
-The number of lines shown in a short dump or the debugger is limited. Traditionally code length is kept to around 80 characters. In short dumps only 72(?) characters are shown, and when using the 2 column code comparison tool only a limited number of characters is shown.
-
-See http://help.sap.com/abapdocu_740/en/abenline_width_guidl.htm
-
-See http://stackoverflow.com/questions/903754/do-you-still-limit-line-length-in-code
-
-### Configuration
-![Configuration](img/04_conf.png)
+Obsolete, moved to http://docs.abapopenchecks.org

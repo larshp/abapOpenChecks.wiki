@@ -1,8 +1,1 @@
-## Method parameters
-
-Unused method parameter, not supplied from anywhere. Remove parameter.
-
-Only works for methods in global classes with at least 2 optional parameters and 1 mandatory parameter.
-
-### Configuration
-![Configuration](img/default_conf.png)
+Obsolete, moved to http://docs.abapopenchecks.org

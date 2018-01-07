@@ -1,8 +1,1 @@
-## Database Access
-
-This check will help separate database accesses into separate packages. If a database access is found outside of the allowed package range an error is reported.
-
-Package must be configured in order to show findings.
-
-### Configuration
-![Configuration](img/32_conf.png)
+Obsolete, moved to http://docs.abapopenchecks.org

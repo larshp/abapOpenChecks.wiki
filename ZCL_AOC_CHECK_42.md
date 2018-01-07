@@ -1,6 +1,1 @@
-## Identical WHEN code
-
-todo
-
-### Configuration
-![Configuration](img/default_conf.png)
+Obsolete, moved to http://docs.abapopenchecks.org

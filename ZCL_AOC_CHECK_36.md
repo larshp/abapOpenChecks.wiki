@@ -1,6 +1,1 @@
-## Exception text not in use
-
-This check will look at the where-used list for all message based exception class texts to see if they are statically refereed to, if not the check issues an error.
-
-### Configuration
-![Configuration](img/default_conf.png)
+Obsolete, moved to http://docs.abapopenchecks.org
